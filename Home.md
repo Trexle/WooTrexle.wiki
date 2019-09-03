@@ -1,1 +1,0 @@
-WooTrexle is %100 complete now. You can extend WooCommerce using WooTrexle extension and connect WooCommerce without any commercial extensions to +100 payment gateway including but not limited to Stripe, Braintree, and authorize.net
